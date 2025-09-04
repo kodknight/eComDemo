@@ -1,0 +1,10 @@
+FROM node:18-alpine
+WORKDIR /server
+COPY server/package*.json .
+# RUN apk add --no-cache npm
+# RUN ls .
+
+RUN npm install
+# COPY server/ .
+EXPOSE 4000
+CMD [ "npm","run","start:dev" ]

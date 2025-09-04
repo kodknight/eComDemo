@@ -1,0 +1,176 @@
+{
+  "common": {
+    "select": {
+      "default": "select"
+    },
+    "cart": {
+      "title": "my cart",
+      "checkout": {
+        "purchase_succeed": {
+          "title": "purchase successful!",
+          "message": "thank you for your order, we are processing it now!",
+          "call_to_action": "check your email with order details and updates",
+          "action": "continue shopping",
+          "order_number": "order number",
+          "estimated_delivery": "estimated delivery",
+          "business_days":"business day(s)"
+        },
+         "purchase_failed": {
+          "title": "purchase cancelled!",
+          "message": "your order has been cancelled, no charges have been made",
+          "call_to_action": "if you encounter any issue during the checkout process. please don't hesitate to contact our support team.",
+          "action": "continue shopping"
+        }
+      },
+      "empty_list": {
+        "title": "It looks empty here.",
+        "desc": "Add a new item to get started!"
+      },
+      "coupon": {
+        "question": "do you have a voucher or gift card?",
+        "apply_coupon": "apply coupon",
+        "available_coupon": "your availlable coupon",
+        "reduction": "off",
+        "invalid_coupon": "invalid coupon"
+      },
+      "order_summary": {
+        "title": "order summary",
+        "original_price": "original price",
+        "savings": "savings",
+        "total": "total",
+        "proceed_to_checkout": "proceed to checkout",
+        "or_of_continue_shopping": "or",
+        "continue_shopping": "continue shopping"
+      }
+    },
+    "upload": {
+      "image": "upload Image"
+    },
+    "categories": {
+      "title": "Explore our categories",
+      "hook": "discover the latest trends in eco-friendly fashion"
+    },
+    "featured": "featured",
+    "addToCart": "add to cart",
+    "empty_list": {
+      "title": "check back soon!",
+      "desc": "No items available at the moment."
+    },
+    "success": {
+      "toast_title": "info"
+    },
+    "errors": {
+      "toast_title": "error occured!"
+    }
+  },
+  "nav": {
+    "home": "home",
+    "cart": "cart",
+    "dashboard": "dashboard",
+    "signin": "sign in",
+    "signup": "sign up",
+    "signout": "sign out"
+  },
+  "auth": {
+    "signup": {
+      "title": "create your account",
+      "fullname": {
+        "label": "full name",
+        "validation": ""
+      },
+      "email": {
+        "label": "email",
+        "validation": ""
+      },
+      "password": {
+        "label": "password",
+        "validation": ""
+      },
+      "password_confirmation": {
+        "label": "confirm password",
+        "validation": ""
+      },
+      "button": "sign up",
+      "footer": {
+        "label": "Already have an account?",
+        "link": "sign in here"
+      },
+      "success": {},
+
+      "errors": {
+        "invalid": "Invalid credentials",
+        "required": "This field is required"
+      }
+    },
+    "signin": {
+      "title": "sign in to your account",
+      "button": "login",
+      "email": {
+        "label": "email",
+        "validation": ""
+      },
+      "password": {
+        "label": "password",
+        "validation": ""
+      },
+      "password-forgotten": "forgot your password?",
+      "footer": {
+        "label": "you don't have an account?",
+        "link": "sign up here"
+      },
+      "success": {},
+
+      "errors": {
+        "invalid": "Invalid credentials",
+        "required": "This field is required"
+      }
+    }
+  },
+  "dashboard": {
+    "stats": {
+      "users": "total users",
+      "products": "total products",
+      "sales": "total sales",
+      "revenue": "total revenue"
+    },
+    "chart": {
+      "sales": "sales",
+      "revenue": "revenue"
+    },
+    "success": {},
+    "errors": {}
+  },
+  "settings": {
+    "success": {},
+    "errors": {}
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "dashboard",
+      "products": "products",
+      "users": "users",
+      "categories": "categories"
+    },
+    "product": {
+      "create": {
+        "title": "create product",
+        "name": "name",
+        "description": "description",
+        "price": "price",
+        "category": "category",
+        "image": "image",
+        "submit": "add product"
+      },
+      "list": { "title": "products" }
+    },
+    "category": {
+      "create": {
+        "title": "create category",
+        "name": "name",
+        "image": "image",
+        "submit": "add category"
+      },
+      "list": { "title": "categories" }
+    }
+  }
+}

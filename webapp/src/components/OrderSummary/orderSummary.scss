@@ -1,0 +1,56 @@
+@use "../../assets/styles/mixins.scss";
+.order_summary {
+  @apply bg-surface text-surface-on p-4 rounded-md flex flex-col gap-4;
+
+  .title {
+    @include mixins.green-text;
+  }
+  hr{
+    @apply border-surface;
+  }
+
+  .order_info,
+  .total_info {
+    @apply flex justify-between;
+
+    .name {
+      @apply capitalize;
+    }
+    .value {
+      @apply font-bold;
+    }
+  }
+  .order_info {
+    @apply flex justify-between;
+
+    .name {
+      @apply text-secondary-light;
+    }
+    .value {
+      @apply  text-secondary-light;
+    }
+  }
+  .savings {
+    .value {
+      @apply text-primary;
+    }
+  }
+  .total_info {
+    .name {
+      @apply font-bold;
+    }
+    .value {
+      @apply flex justify-between text-primary;
+    }
+  }
+  a {
+    @apply text-center text-primary;
+    span {
+      @apply text-surface-on text-xs;
+    }
+  }
+
+@media (min-width:mixins.$lg) {
+    @apply w-[22em];
+}
+}

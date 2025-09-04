@@ -1,0 +1,12 @@
+.switch {
+  @apply cursor-pointer relative h-5 w-12 rounded-full bg-secondary-light outline-none;
+  &[data-state=checked] {
+    @apply bg-primary;
+  }
+  .thumb {
+    @apply mx-1 block size-4 rounded-full bg-white transition-transform;
+    &[data-state=checked] {
+      @apply size-6 absolute -top-0.5 -right-1;
+    }
+  }
+}

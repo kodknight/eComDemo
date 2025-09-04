@@ -1,0 +1,9 @@
+@use "../../assets/styles/mixins.scss";
+
+.skeleton{
+    @include mixins.skeleton;
+}
+
+.bg-skeleton{
+    @apply  bg-secondary-light bg-opacity-10;     
+}

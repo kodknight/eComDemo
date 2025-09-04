@@ -1,0 +1,10 @@
+FROM node:18-alpine
+WORKDIR /webapp
+COPY webapp/package*.json ./
+# RUN apk add --no-cache npm
+# RUN ls ./
+
+RUN npm i
+COPY webapp/ .
+EXPOSE 3000
+CMD [ "npm","start" ]

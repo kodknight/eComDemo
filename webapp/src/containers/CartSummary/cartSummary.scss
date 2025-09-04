@@ -1,0 +1,19 @@
+@use "../../assets/styles/mixins.scss";
+.cart {
+  @apply flex flex-wrap gap-4 w-full items-start justify-center;
+
+  .cart_info {
+    @apply w-full flex flex-col gap-4  m-2;
+  }
+  .cart_products {
+    @apply w-full flex flex-col gap-2  m-2 ;
+  }
+  @media (min-width: mixins.$lg) {
+    .cart_products {
+      @apply w-[60%] max-w-[50em];
+    }
+    .cart_info {
+      @apply w-fit;
+    }
+  }
+}

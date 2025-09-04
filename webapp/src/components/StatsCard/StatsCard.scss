@@ -1,0 +1,15 @@
+.stats-card {
+  @apply relative bg-primary-light text-primary-on rounded-md min-w-80 h-32 overflow-hidden p-8;
+  .content {
+    @apply flex flex-col justify-center items-start h-full overflow-visible;
+    h6 {
+      @apply font-medium  first-letter:uppercase;
+    }
+    h5 {
+      @apply font-bold text-4xl;
+    }
+  }
+  .icon {
+    @apply size-32 absolute top-1/2 -right-4 opacity-20 -translate-y-1/2;
+  }
+}

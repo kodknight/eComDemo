@@ -1,0 +1,36 @@
+{
+  "errors": {
+    "internal_server": "Internal Server Error",
+    "unexpected_error":"Unexpected error occured",
+    "not_found": "No {{resource}} found",
+    "validation_failed": "Some fields are invalid.",
+    "create": "We couldn't create the {{resource}}. Please try again.",
+    "delete": "We couldn't delete the {{resource}}. Please try again.",
+    "update": "We couldn't update the {{resource}}. Please try again."
+  },
+  "unauthorized":{
+    "Unauthorized": "Unauthorized access",
+    "missing_token":"Unauthorized - No access token provided",
+    "expired_token":"Unauthorized - access token Expired",
+    "admin_only":"Unauthorized - Access denied admin Only"
+  },
+  "success": {
+    "ok": "Operation completed successfully",
+    "create": "We created the {{resource}} successfully",
+    "delete": "We deleted the {{resource}} successfully",
+    "update": "We updated the {{resource}} successfully"
+  },
+  "warnings": {
+    "deprecated": "This feature is deprecated",
+    "user_exist":"User already exists"
+  },
+  "auth": {
+    "login_success": "Logged in successfully",
+    "logout_success": "Logged out successfully",
+    "login_failed": "Invalid email or password",
+    "missing_token":"No Refresh Token provided",
+    "invalid_token":"Invalid Refresh Token",
+    "login_required":"You must sign in first to access this resource."
+
+  }
+}

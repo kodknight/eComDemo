@@ -1,0 +1,29 @@
+@use "../../assets/styles/mixins.scss";
+
+.form-field {
+  &-input {
+    @include mixins.input;
+    :autofill {
+      @apply rounded;
+   
+    }
+    > svg,
+    > img {
+      @apply absolute top-1/2 left-2 -translate-y-1/2;
+    }
+  }
+
+  label span {
+    @apply capitalize;
+  }
+  [data-invalid] {
+    @apply animate-bounce;
+  }
+  [type="file"] {
+    @apply hidden w-1/2;
+  }
+
+  textarea {
+    @apply h-32 pt-2 resize-none;
+  }
+}

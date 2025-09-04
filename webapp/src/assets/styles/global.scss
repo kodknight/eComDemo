@@ -1,0 +1,50 @@
+@use "./mixins.scss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply h-[100vh] w-full text-white bg-body bg-fixed bg-[radial-gradient(ellipse_at_top,rgba(16,185,129,0.3)_0%,rgba(10,80,60,0.2)_75%,rgba(0,0,0,0.1)_100%)];
+
+  @media (max-width: mixins.$md) {
+    > div {
+      @apply min-h-full w-full;
+    }
+  }
+ 
+}
+
+// h1 {
+//   @include mixins.green-text;
+//   @apply text-2xl;
+// }
+
+a {
+  @apply font-semibold first-letter:uppercase;
+}
+
+.button {
+  @include mixins.icon-button;
+}
+
+svg {
+  @apply inline;
+}
+
+.badge-before {
+  &::before {
+    @include mixins.badge;
+    @apply -top-2 left-3;
+  }
+}
+
+.badge-after {
+  &::after {
+    @include mixins.badge;
+  }
+}
+
+.dashboard {
+  @apply flex flex-col gap-20 justify-between items-center h-full;
+}

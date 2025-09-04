@@ -1,0 +1,6 @@
+.icon-button{
+    @apply flex items-center justify-center bg-transparent rounded-full size-10;
+    &:hover{
+        @apply bg-secondary bg-opacity-10;
+    }
+}

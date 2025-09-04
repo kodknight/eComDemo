@@ -1,0 +1,24 @@
+@use "../../assets/styles/mixins.scss";
+.coupon {
+  @apply bg-surface p-4 rounded-md w-full box-border flex flex-col  gap-4;
+  .coupon_info {
+    h6 {
+      @apply first-letter:capitalize  font-bold;
+    }
+    p {
+      @apply capitalize text-success text-sm;
+      &.inactive {
+        @apply line-through text-error;
+      }
+      span {
+        @apply uppercase;
+      }
+    }
+  }
+  input {
+    @include mixins.input;
+  }
+  @media (min-width: mixins.$lg) {
+    @apply w-[22em];
+  }
+}

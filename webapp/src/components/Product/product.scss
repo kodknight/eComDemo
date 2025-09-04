@@ -1,0 +1,18 @@
+.product{
+    @apply flex flex-col gap-4 my-4 mx-auto;
+    header .img{
+        @apply w-full h-60 object-cover rounded-lg;
+    }
+    footer{
+        h3{
+            @apply capitalize;
+        }
+        h2{
+            @apply text-[var(--green-color)] before:content-[attr(data-before)] text-3xl font-bold;
+        }
+        button.stretched{
+            @apply w-full;
+        }
+    }
+    @apply w-80 p-4 border-solid border-opacity-40 border border-gray-500 bg-slate-400 bg-opacity-5 rounded-md;
+}

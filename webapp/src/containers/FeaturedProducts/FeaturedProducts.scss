@@ -1,0 +1,25 @@
+@use "../../assets/styles/mixins.scss";
+
+.featured-products {
+  @apply w-fit mx-auto;
+  header {
+    h1 {
+      @include mixins.big-title;
+    }
+  }
+  .items {
+    @apply grid grid-cols-1 gap-4 m-auto;
+  }
+
+  @media (min-width: mixins.$md) {
+    .items {
+      @apply grid-cols-2;
+    }
+  }
+
+  @media (min-width: mixins.$lg) {
+    .items {
+      @apply grid-cols-3;
+    }
+  }
+}

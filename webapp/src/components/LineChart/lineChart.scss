@@ -1,0 +1,8 @@
+@use "../../assets/styles/mixins.scss";
+.chart{
+    @apply w-full h-96;
+
+    @media (min-width:mixins.$md){
+        @apply w-9/12; 
+    }
+}

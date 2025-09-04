@@ -1,0 +1,8 @@
+@use "../../assets/styles/mixins.scss";
+.stats-cards {
+  @apply flex flex-row gap-4 flex-wrap items-center justify-center;
+
+//   @media (min-width: mixins.$md) {
+//     @apply flex-row;
+//   }
+}

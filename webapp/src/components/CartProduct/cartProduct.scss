@@ -1,0 +1,43 @@
+@use "../../assets/styles/mixins.scss";
+
+.cart_product {
+  @apply bg-surface p-4 rounded-md w-full flex flex-col gap-2;
+
+  .product_info {
+    @apply flex flex-col gap-2;
+    img {
+      @apply w-full rounded-sm object-cover;
+    }
+    .product_details {
+      @apply flex flex-col justify-between items-start gap-2;
+
+      h6 {
+        @apply font-bold text-xl capitalize text-surface-on;
+      }
+      .desc {
+        @apply text-secondary-light font-light text-sm;
+      }
+      .price {
+        @apply text-primary font-bold text-xl text-right w-full;
+      }
+    }
+  }
+  .cart_info {
+    @apply flex flex-row w-[100%] justify-between gap-2;
+    input {
+      @include mixins.input;
+    }
+    svg {
+      @apply stroke-error size-5;
+    }
+  }
+  @media (min-width: mixins.$sm) {
+    .product_info {
+      @apply flex-row;
+
+      img {
+        @apply size-40;
+      }
+    }
+  }
+}

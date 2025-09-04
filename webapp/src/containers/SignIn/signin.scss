@@ -1,0 +1,5 @@
+@use "../../assets/styles/mixins.scss";
+
+.signin {
+  @include mixins.form-wrapper;
+}

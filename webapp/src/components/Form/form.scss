@@ -1,0 +1,11 @@
+
+.form {
+  @apply flex flex-col gap-14 justify-between rounded-lg w-[90vw] min-h-fit h-[80vh] bg-surface p-4 md:max-w-[30em] md:h-fit;
+
+  .fields {
+    @apply flex flex-col gap-8;
+  }
+  .submit {
+  @apply py-2;
+}
+}

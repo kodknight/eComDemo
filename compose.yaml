@@ -1,0 +1,67 @@
+services:
+  db:
+    image: mongo
+    restart: always
+    ports:
+      - 27017:27017
+    volumes:
+      - "./data/db:/data/db"
+    networks:
+      - private
+
+  cache_db:
+    image: redis:alpine3.21
+    # ports:
+    #   - 6380:6379
+    networks:
+      - private
+  web:
+    depends_on:
+      - server
+    image: nginx
+    ports:
+      - "80:80"
+    networks:
+      - public
+      - private
+
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      # - /var/lib/mongodb:/data/db
+
+  webapp:
+    depends_on:
+      - server
+    build:
+      dockerfile: webapp/dockerfile
+    ports:
+      - 3000:3000
+    volumes:
+      - "./data/webapp:/data"
+    environment:
+      - NODE_ENV=developement
+    networks:
+      - public
+  server:
+    depends_on:
+      - db
+      - cache_db
+    build:
+      dockerfile: server/dockerfile
+    # ports:
+    #   - 4000:4000
+    volumes:
+      - "./data/server:/data"
+      - "./server:/server"
+
+    # environment:
+    #   - PORT=4000
+    #   - ACCESS_TOKEN_SECRET_KEY=
+    #   - MONGO_DB_URI=mongodb://db:27017/ecom_dev
+    #   - REDIS_DB_URI=redis://cache_db:6379
+    #   - STRIPE_SECRET_KEY=   
+    networks:
+      - private
+networks:
+  public:
+  private:

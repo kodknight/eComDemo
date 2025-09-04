@@ -1,0 +1,15 @@
+.square-card{
+    @apply relative h-80 w-80 bg-no-repeat bg-center bg-cover rounded-md bg-clip-padding
+
+;
+    img{
+
+    }
+    .desc{
+        @apply absolute bottom-1 left-4;
+
+        h6{
+            @apply font-extrabold first-letter:uppercase;
+        }
+    }
+}

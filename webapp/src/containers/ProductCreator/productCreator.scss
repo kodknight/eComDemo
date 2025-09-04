@@ -1,0 +1,6 @@
+
+@use "../../assets/styles/mixins.scss";
+.product-form {
+  @include mixins.form-wrapper;
+
+}

@@ -1,0 +1,56 @@
+@use "../../assets/styles/mixins.scss";
+
+.checkout {
+  @apply bg-surface m-2 p-4 flex flex-col gap-4 justify-center items-center rounded-md h-full;
+
+  &.failed {
+    .icon {
+      @apply stroke-error;
+    }
+    .title {
+      @apply text-error;
+    }
+    .action {
+      @apply bg-surface-light;
+    }
+  }
+
+  &.succeed {
+    .icon {
+      @apply stroke-success;
+    }
+    .title {
+      @apply text-success;
+    }
+
+    .call_to_action {
+      @apply text-success font-bold ;
+    }
+  }
+  .icon {
+    @apply size-16;
+  }
+
+  .title {
+    @apply text-2xl font-bold first-letter:uppercase;
+  }
+
+  .desc {
+    @apply text-center first-letter:uppercase;
+  }
+
+  .call_to_action {
+    @apply text-sm first-letter:uppercase text-center;
+  }
+
+  .details {
+    @apply w-full text-secondary-light bg-surface-light rounded p-2 ;
+    .info{
+        @apply flex justify-between;
+    }
+  }
+
+  @media (min-width:mixins.$md) {
+     @apply absolute top-1/2 right-1/2 translate-x-1/2 -translate-y-1/2 max-w-96 max-h-fit  ;
+  }
+}
